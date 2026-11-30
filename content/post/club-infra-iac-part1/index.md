@@ -9,7 +9,7 @@ tags:
     - "authentik"
     - "Cloudflare"
 categories:
-    - "未分類"
+    - "アドカレ"
 draft: true
 ---
 
