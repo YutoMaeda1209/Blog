@@ -10,7 +10,7 @@ tags:
     - "Cloudflare"
 categories:
     - "アドカレ"
-draft: true
+draft: false
 ---
 
 ## はじめに
