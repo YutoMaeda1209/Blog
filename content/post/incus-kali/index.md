@@ -1,6 +1,6 @@
 ---
 title: "Kali LinuxをIncus (LXC)で動かしてみた"
-date: "2026-12-14T00:00:00+09:00"
+date: "2026-12-13T23:45:02+09:00"
 description: "Incusを使ってKali Linuxをシステムコンテナとして動かす手順と、ハマったところをまとめました"
 tags:
     - "Linux"
