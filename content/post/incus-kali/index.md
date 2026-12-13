@@ -1,18 +1,15 @@
 ---
 title: "Kali LinuxをIncus (LXC)で動かしてみた"
-date: 2026-12-14
-categories:
-  - アドカレ
+date: "2026-12-14T00:00:00+09:00"
+description: "Incusを使ってKali Linuxをシステムコンテナとして動かす手順と、ハマったところをまとめました"
 tags:
-  - Linux
-  - Incus
-  - Kali Linux
+    - "Linux"
+    - "Incus"
+    - "Kali Linux"
+categories:
+    - "アドカレ"
+draft: false
 ---
-
-<!--
-下書きメモ（公開前に消してください）
-- コマンドはIncus公式ドキュメント、Kali公式ドキュメント、images.linuxcontainers.org（2026/12/11時点）をもとにしています。手元の手順と違うところがあれば直してください。
--->
 
 ## はじめに
 
