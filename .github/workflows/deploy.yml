@@ -34,7 +34,7 @@ jobs:
         with:
           oauth-client-id: ${{ vars.TS_CLIENT_ID }}
           audience: ${{ vars.TS_AUDIENCE }}
-          tags: tag:deploy-blog
+          tags: tag:deploy
           ping: blog.taile65cb9.ts.net
       # Tailscale SSH authenticates the runner by its tailnet identity, so no SSH key is needed.
       - name: Deploy to Server

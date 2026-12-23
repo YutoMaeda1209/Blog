@@ -2,7 +2,7 @@
 
 Hugo + [hugo-theme-stack](https://github.com/CaiJimmy/hugo-theme-stack) で構築した個人ブログ。
 
-- URL: https://www.yuchigames.com
+- URL: https://www.mendako.dev
 - テーマ: hugo-theme-stack
 - 言語設定: 日本語 (`ja-jp`)
 
